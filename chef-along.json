@@ -1,0 +1,9 @@
+{
+  "about": "Chef Along keeps the recipes you share here.",
+  "recipes": {
+    "brians-harvest-bread": {
+      "name": "Brian's harvest bread",
+      "on": "2026-12-28"
+    }
+  }
+}
