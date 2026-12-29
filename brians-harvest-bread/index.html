@@ -304,6 +304,11 @@ textarea:focus-visible { outline: 3px solid var(--go); outline-offset: 2px; }
   .ways { font-size: .95rem; }
   .trail button { font-size: .85rem; }
 }
+@container app (max-width: 480px) {
+  .bar { padding-inline: .9rem; }
+  .bar.busy .main { font-size: 1.35rem; }
+  .bar .quiet { padding: .6rem .4rem; }
+}
 @container app (max-height: 740px) and (min-width: 761px) {
   .shelf { grid-template-columns: minmax(15rem, 38%) minmax(0, 1fr); padding-block: .6rem .8rem; }
   .add { padding: .7rem; }
