@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Brian's harvest bread · Chef Along</title>
-<meta name="description" content="Two crackly loaves with a buttery overnight starter, wheat germ and bran One small step at a time, in Chef Along."><meta name="chef-along" content="a2d8861c7fa5">
+<meta name="description" content="Two crackly loaves with a buttery overnight starter, wheat germ and bran One small step at a time, in Chef Along."><meta name="chef-along" content="dbd8d70b7485">
 <meta property="og:type" content="article"><meta property="og:site_name" content="Chef Along">
 <meta property="og:title" content="Brian's harvest bread"><meta property="og:description" content="Two crackly loaves with a buttery overnight starter, wheat germ and bran One small step at a time, in Chef Along.">
 <meta property="og:url" content="https://bookbran.github.io/recipes/brians-harvest-bread/"><meta property="og:image" content="https://bookbran.github.io/recipes/brians-harvest-bread/card.jpg">
@@ -64,8 +64,6 @@ h1, h2, h3 { font-family: var(--fun); font-weight: 400; line-height: 1.04; text-
 .plate .em span { display: block; }
 
 /* the front: what sounds good, with the plates above the box and the recipes below it */
-.shelf { flex: 1; min-height: 0; padding: 1rem 1.4rem 1.2rem; }
-.col { min-height: 0; min-width: 0; display: flex; flex-direction: column; gap: .8rem; }
 .front { flex: 1; min-height: 0; overflow-y: auto; padding: 1rem 0 2rem; }
 .front > * { width: min(100%, 76rem); margin-inline: auto; padding-inline: 1.6rem; }
 .hello { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: .9rem; }
@@ -141,12 +139,6 @@ h1, h2, h3 { font-family: var(--fun); font-weight: 400; line-height: 1.04; text-
 .bar .main { white-space: nowrap; }
 input { flex: 1; min-width: 0; font: 600 1rem Figtree, sans-serif; color: var(--ink); background: var(--bg); border: 0; border-radius: 10px; padding: .7rem .8rem; }
 input::placeholder { color: var(--dim); opacity: 1; }
-.detail { background: var(--up); border-radius: 24px; padding: 1.4rem; }
-.lead { display: flex; gap: 1.3rem; align-items: center; padding-right: 4.5rem; }
-.lead .plate { width: clamp(6rem, 24cqh, 11rem); }
-.lead .plate .em { font-size: 56cqw; }
-.lead h2 { font-size: clamp(1.9rem, 4.6cqw, 3.4rem); }
-.lead p { font-size: 1.15rem; margin-top: .5rem; }
 .facts { color: var(--dim); font-size: 1rem !important; }
 .facts a { color: inherit; font-weight: 700; text-underline-offset: .2em; }
 .need { flex: 1; min-height: 0; overflow-y: auto; }
@@ -340,15 +332,6 @@ textarea:focus-visible { outline: 3px solid var(--go); outline-offset: 2px; }
   .words { justify-content: flex-start; }
   .bar .quiet span { display: none; }
   .bar .quiet svg { width: 1.7em; height: 1.7em; }
-  .shelf { display: flex; flex-direction: column; overflow-y: auto; gap: .8rem; padding: .6rem 1rem 0; }
-  .shelf > .col, .shelf > .col > * { flex: none; }
-  .shelf .need { overflow: visible; }
-  .lead { gap: .9rem; padding-right: 0; }
-  .lead > div { min-width: 0; }
-  .shelf .lead .plate { width: 5.5rem; }
-  .shelf .lead h2 { font-size: 1.8rem; }
-  .shelf .foot { position: sticky; bottom: 0; background: var(--up); padding: .6rem 0 1rem; }
-  .shelf .detail { padding-bottom: 0; border-radius: 24px 24px 0 0; }
   .plan { padding: .6rem 1rem 1rem; }
   .front > * { padding-inline: 1rem; }
   .stage.look { display: flex; flex-direction: column; align-items: stretch; gap: .9rem; padding: .7rem 1rem 0; }
@@ -378,7 +361,6 @@ textarea:focus-visible { outline: 3px solid var(--go); outline-offset: 2px; }
   .bar .quiet { padding: .6rem .4rem; }
 }
 @container app (max-height: 740px) and (min-width: 761px) {
-  .shelf { padding-block: .6rem .8rem; }
   .front { padding-top: .6rem; }
   .hello { gap: .6rem; }
   .hello h1 { font-size: 2.2rem; }
@@ -396,8 +378,6 @@ textarea:focus-visible { outline: 3px solid var(--go); outline-offset: 2px; }
   .stage.look { padding-block: .3rem 0; }
 }
 @container app (max-height: 640px) {
-  .lead .plate { width: 5rem; }
-  .detail { padding: 1rem 1.2rem; gap: .5rem; }
   .bar { padding-block: .4rem .8rem; }
 }
 
@@ -427,14 +407,11 @@ textarea:focus-visible { outline: 3px solid var(--go); outline-offset: 2px; }
 /* one recipe, shared: no list and no box, and it has to feel right on a phone */
 html.shared, html.shared body { height: 100dvh; }
 html.shared body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
-.shelf.shared { display: flex; flex-direction: column; width: min(100%, 62rem); margin: 0 auto; gap: .8rem; overflow: hidden; }
-.shared > header { display: flex; align-items: center; gap: .6rem; font: 400 1.3rem/1 var(--fun); flex: none; min-height: 3rem; }
-.shared > footer { color: var(--dim); text-align: center; flex: none; }
-.shared > footer a { color: var(--ink); text-underline-offset: .2em; }
-.shelf.shared > .detail { flex: 1; }
-.shared .lead { padding-right: 0; }
-.shared .lead h1 { font-size: clamp(1.8rem, 5cqw, 3.4rem); }
-.shared .foot .hold { margin-right: auto; font-size: .95rem !important; flex: 1 1 12rem; }
+.sent { width: min(100%, 90rem); margin: 0 auto; }
+.sent > .topline { display: flex; align-items: center; gap: .6rem; font: 400 1.3rem/1 var(--fun); min-height: 3.4rem; }
+.sent .hold { flex: 1 1 12rem; align-self: center; }
+.sent > footer { flex: none; color: var(--dim); text-align: center; padding: 0 1rem .9rem; }
+.sent > footer a { color: var(--ink); text-underline-offset: .2em; }
 html.shared .corner { opacity: 1; }
 html.shared .corner:not(.low) { top: calc(var(--rails, 0px) + 1rem); }
 .done .acts { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
@@ -446,14 +423,12 @@ html.shared .done { gap: .9rem; }
 html.shared .done .plate { width: min(11rem, 20cqh); }
 html.shared .done h1 { font-size: 3.2rem; }
 @container app (max-width: 760px) {
-  .shelf.shared { overflow-y: auto; padding: .4rem .9rem .7rem; }
-  .shelf.shared > .detail { flex: 1 0 auto; border-radius: 24px; padding: 1.1rem; }
-  .shared .lead { align-items: flex-start; }
-  .shelf.shared .lead .plate { width: 4.8rem; }
-  .shared .tiles { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
-  .shared .foot .main { flex: 1 0 100%; justify-content: center; }
-  .shared .foot .hold { flex-basis: 100%; }
-  .shelf.shared .foot { bottom: -.7rem; }
+  .sent .bar { padding-bottom: .5rem; }
+  .sent .next { flex: 1 0 100%; flex-direction: row; align-items: center; margin: 0; }
+  .sent .next .main { flex: 1; justify-content: center; }
+  .sent .next .quiet { padding: .6rem .8rem; }
+  .sent .hold { text-align: center; }
+  .sent > footer { padding-bottom: .6rem; }
   html.shared .corner.low { display: none; }
   html.shared .done h1 { font-size: 2.6rem; }
   .invite { padding: 1.3rem 1.1rem; }
@@ -501,6 +476,14 @@ html.shared .done h1 { font-size: 3.2rem; }
 @keyframes sizzle { 25% { transform: translate(1%,-1%); } 75% { transform: translate(-1%,1%); } }
 @keyframes flip { 50% { transform: translateY(-24%) rotate(180deg); } to { transform: rotate(360deg); } }
 @keyframes steam { 50% { transform: translateY(-4%) scale(1.03); } }
+/* short phones: the ingredients get the room */
+@container app (max-width: 760px) and (max-height: 720px) {
+  .about .line { display: none; }
+  .about h1 { font-size: 1.5rem; }
+  .about { grid-template-columns: 4.4rem minmax(0, 1fr); }
+  .serve { height: 4.4rem; }
+  .sent .next .main { font-size: 1.5rem; }
+}
 </style>
 </head>
 <body>
@@ -644,7 +627,7 @@ if (typeof module === 'object' && module.exports) module.exports = Cook
 else root.Cook = Cook
 })(typeof self === 'object' ? self : this)
 
-self.CHEF_SHARED = {"id":"brians-harvest-bread","name":"Brian's harvest bread","kind":"bake","emoji":"🍞","color":"#ffce7a","tagline":"Two crackly loaves with a buttery overnight starter, wheat germ and bran","serves":"2 loaves","time":"Overnight, then about 7 hours","need":[{"e":"🌾","n":"White bread flour","a":"900 g, plus some for dusting"},{"e":"🌾","n":"Whole wheat flour","a":"100 g"},{"e":"🌱","n":"Wheat germ","a":"50 g"},{"e":"🟤","n":"Wheat bran","a":"20 g"},{"e":"🧂","n":"Salt, not iodized","a":"20 g"},{"e":"🫧","n":"Instant dried yeast","a":"1/8 tsp, then 3/4 tsp"},{"e":"💧","n":"Warm water","a":"780 g"},{"e":"🥘","n":"Lidded Dutch ovens","a":"2, or 1 used twice"},{"e":"🥣","n":"Big tubs with lids","a":"2"},{"e":"🌡️","n":"Kitchen thermometer","a":"1"}],"parts":[{"name":"Tonight","color":"#c9b2ff","steps":[{"id":"tub","e":["🥣"],"move":"bounce","do":"Get out a big tub with a lid.","how":"Start around 6 in the evening, and you can bake at noon tomorrow."},{"id":"t-flour","e":["🌾","⚖️"],"move":"pour","do":"Weigh white flour into the tub.","how":"Zero the scale with the tub on it first.","measure":{"tool":"scale","amount":"500 g"}},{"id":"t-yeast","e":["🫧","🥄"],"move":"shake","do":"Add a tiny bit of yeast.","how":"An eighth of a teaspoon. It has all night, so it only needs a few friends.","measure":{"tool":"spoon","amount":"1/8 tsp","also":"instant dried yeast"}},{"id":"t-water","e":["💧","⚖️"],"move":"pour","do":"Pour in warm water.","how":"85°F (29°C), about as warm as a kiddie pool in July.","measure":{"tool":"scale","amount":"500 g"}},{"id":"t-mix","e":["🥄","🥣"],"move":"stir","do":"Stir until the dry flour is gone.","how":"It should look like thick, lumpy pancake batter. That is your poolish."},{"id":"t-sleep","e":["😴","🥣"],"move":"steam","do":"Cover it and go to bed.","how":"12 to 14 hours on the counter. Look for lots of bubbles in the morning.","timer":{"min":720,"label":"Poolish","then":"Bubbly on top? Time to mix the dough.","wait":true}}]},{"name":"Dry mix","color":"#ffe08a","steps":[{"id":"d-tub","e":["🥣"],"move":"bounce","do":"Get out a second big tub.","how":"Leave the bubbly one alone for now."},{"id":"d-ww","e":["🌾","⚖️"],"move":"pour","do":"Weigh in the whole wheat flour.","how":"Zero the scale after each thing you add.","measure":{"tool":"scale","amount":"100 g"}},{"id":"d-white","e":["🌾","⚖️"],"move":"pour","do":"Add the white flour.","how":"Right on top.","measure":{"tool":"scale","amount":"400 g"}},{"id":"d-germ","e":["🌱","⚖️"],"move":"shake","do":"Add the wheat germ.","how":"It smells a little like toasted nuts.","measure":{"tool":"scale","amount":"50 g"}},{"id":"d-bran","e":["🟤","⚖️"],"move":"shake","do":"Add the wheat bran.","how":"It looks like sawdust, and it tastes like a bakery.","measure":{"tool":"scale","amount":"20 g"}},{"id":"d-salt","e":["🧂","⚖️"],"move":"shake","do":"Add the salt.","how":"Not iodized. Brian was very clear about that.","measure":{"tool":"scale","amount":"20 g"}},{"id":"d-yeast","e":["🫧","🥄"],"move":"shake","do":"Add the rest of the yeast.","how":"More of it this time, because now you want it to hurry.","measure":{"tool":"spoon","amount":"3/4 tsp","also":"3 g"}},{"id":"d-stir","e":["🥄"],"move":"stir","do":"Stir the dry mix.","how":"Until the speckles are even all the way through."}]},{"name":"Dough","color":"#a9d8ff","steps":[{"id":"w-water","e":["💧","🥣"],"move":"pour","do":"Pour warm water around the bubbly tub.","how":"105°F (41°C). Pour along the edges, so the poolish lets go of the sides.","measure":{"tool":"scale","amount":"280 g"}},{"id":"w-tip","e":["🥣","🌾"],"move":"pour","do":"Tip all of it into the dry mix.","how":"Every last gloopy bit."},{"id":"w-mix","e":["✋","💧"],"move":"stir","do":"Mix it with a wet hand.","how":"Squish and fold until no dry flour hides at the bottom. Wet your hand again when it sticks."},{"id":"w-rest","e":["😴","🥣"],"move":"steam","do":"Cover the dough and let it rest.","how":"Half an hour. It looks rough now, and that is fine.","timer":{"min":30,"label":"Dough","then":"Give the dough its first fold.","wait":true}},{"id":"w-fold1","e":["✋","🥣"],"move":"flip","do":"Fold the dough.","how":"Wet hand. Pull one side up and over, turn the tub a quarter, and go all the way around."},{"id":"w-rest2","e":["😴","🥣"],"move":"steam","do":"Cover it for another half hour.","how":"You can feel it getting stretchier.","timer":{"min":30,"label":"Dough","then":"Give the dough its second fold.","wait":true}},{"id":"w-fold2","e":["✋","🥣"],"move":"flip","do":"Fold it one more time.","how":"Same moves. It should hold its shape a little better now."},{"id":"w-rise","e":["🎈","🥣"],"move":"steam","do":"Cover it and let it grow.","how":"One to two hours, until it is big, soft and jiggly.","timer":{"min":75,"label":"Rise","then":"Big and jiggly? Shape it. If not, wait.","wait":true}}]},{"name":"Shape","color":"#ffb7a1","steps":[{"id":"s-dust","e":["🌾","🧺"],"move":"shake","do":"Flour two bowls or baskets.","how":"Pick ones a little bigger than each ball of dough. Be generous with the flour."},{"id":"s-tip","e":["🌾","🥣"],"move":"pour","do":"Tip the dough onto a floured counter.","how":"Go gently, so you keep the bubbles."},{"id":"s-half","e":["🔪","🍞"],"move":"chop","do":"Cut the dough in two.","how":"Close enough is close enough."},{"id":"s-ball","e":["✋","🍞"],"move":"flip","do":"Pull each half into a tight ball.","how":"Fold the edges to the middle, flip it over, and drag it toward you until the top is snug."},{"id":"s-in","e":["🍞","🧺"],"move":"drop","do":"Put the balls in the floured bowls.","how":"Folded side down."},{"id":"s-proof","e":["😴","🍞"],"move":"steam","do":"Cover them with a towel.","how":"About an hour. Next you heat the pots, because they need most of that hour.","timer":{"min":60,"label":"Loaves","then":"Poke one. If it springs back slowly, bake.","wait":true,"meanwhile":["s-oven"]}},{"id":"s-oven","e":["🔥","🥘"],"move":"sizzle","do":"Heat the Dutch ovens at 475°F.","how":"246°C, lids on, in the oven. Brian wrote \"HOT!\" and he meant it. Get out your thickest mitts."}]},{"name":"Bake","color":"#ffa36b","steps":[{"id":"b-in","e":["🍞","🥘"],"move":"drop","do":"Turn each loaf into a hot pot.","how":"Mitts on. One pot? Bake one loaf, and keep the other in the fridge until it is empty."},{"id":"b-lid","e":["🥘","🔥"],"move":"steam","do":"Lids on, and back in the oven.","how":"The lid traps the steam, and the steam makes the crust crackle.","timer":{"min":30,"label":"Lids on","then":"Take the lids off.","wait":true}},{"id":"b-off","e":["🥘","💨"],"move":"steam","do":"Take the lids off and keep baking.","how":"Mitts on, and lean back from the steam. Check it after 15 minutes.","timer":{"min":15,"label":"Lids off","then":"Check the color and the temperature.","wait":true}},{"id":"b-check","e":["🌡️","🍞"],"move":"bounce","do":"Check the middle of a loaf.","how":"You want 195°F (91°C) and a deep brown crust. Not there? Give it 5 more minutes.","canTime":"5 more"},{"id":"b-rack","e":["🍞","🧤"],"move":"drop","do":"Move the loaves to a rack.","how":"Listen closely, and you can hear the crust crackle."},{"id":"b-rest","e":["😴","🍞"],"move":"steam","do":"Let them rest for 90 minutes.","how":"Brian's rule. The middle is still setting, so hide the bread knife.","timer":{"min":90,"label":"Bread","then":"Slice it, and send Brian a picture."}}]}],"source":"https://www.eatyourbooks.com/library/recipes/926584/harvest-bread-with-poolish","from":"Brian's notes on the harvest bread in Flour Water Salt Yeast, by Ken Forkish"}
+self.CHEF_SHARED = {"id":"brians-harvest-bread","name":"Brian's harvest bread","kind":"bake","emoji":"🍞","color":"#ffce7a","tagline":"Two crackly loaves with a buttery overnight starter, wheat germ and bran","serves":"2 loaves","time":"Overnight, then about 7 hours","need":[{"e":"🌾","n":"White bread flour","a":"900 g, plus some for dusting"},{"e":"🌾","n":"Whole wheat flour","a":"100 g"},{"e":"🌱","n":"Wheat germ","a":"50 g"},{"e":"🟤","n":"Wheat bran","a":"20 g"},{"e":"🧂","n":"Salt, not iodized","a":"20 g"},{"e":"🫧","n":"Instant dried yeast","a":"1/8 tsp, then 3/4 tsp"},{"e":"💧","n":"Warm water","a":"780 g"},{"e":"🥘","n":"Lidded Dutch ovens","a":"2, or 1 used twice"},{"e":"🥣","n":"Big tubs with lids","a":"2"},{"e":"🌡️","n":"Kitchen thermometer","a":"1"}],"parts":[{"name":"Tonight","color":"#c9b2ff","steps":[{"id":"tub","e":["🥣"],"move":"bounce","do":"Get out a big tub with a lid.","how":"Start around 6 in the evening, and you can bake at noon tomorrow."},{"id":"t-flour","e":["🌾","⚖️"],"move":"pour","do":"Weigh white flour into the tub.","how":"Zero the scale with the tub on it first.","measure":{"tool":"scale","amount":"500 g"}},{"id":"t-yeast","e":["🫧","🥄"],"move":"shake","do":"Add a tiny bit of yeast.","how":"An eighth of a teaspoon. It has all night, so it only needs a few friends.","measure":{"tool":"spoon","amount":"1/8 tsp","also":"instant dried yeast"}},{"id":"t-water","e":["💧","⚖️"],"move":"pour","do":"Pour in warm water.","how":"85°F (29°C), about as warm as a kiddie pool in July.","measure":{"tool":"scale","amount":"500 g"}},{"id":"t-mix","e":["🥄","🥣"],"move":"stir","do":"Stir until the dry flour is gone.","how":"It should look like thick, lumpy pancake batter. That is your poolish."},{"id":"t-sleep","e":["😴","🥣"],"move":"steam","do":"Cover it and go to bed.","how":"12 to 14 hours on the counter. Look for lots of bubbles in the morning.","timer":{"min":720,"label":"Poolish","then":"Bubbly on top? Time to mix the dough.","wait":true}}]},{"name":"Dry mix","color":"#ffe08a","steps":[{"id":"d-tub","e":["🥣"],"move":"bounce","do":"Get out a second big tub.","how":"Leave the bubbly one alone for now."},{"id":"d-ww","e":["🌾","⚖️"],"move":"pour","do":"Weigh in the whole wheat flour.","how":"Zero the scale after each thing you add.","measure":{"tool":"scale","amount":"100 g"}},{"id":"d-white","e":["🌾","⚖️"],"move":"pour","do":"Add the white flour.","how":"Right on top.","measure":{"tool":"scale","amount":"400 g"}},{"id":"d-germ","e":["🌱","⚖️"],"move":"shake","do":"Add the wheat germ.","how":"It smells a little like toasted nuts.","measure":{"tool":"scale","amount":"50 g"}},{"id":"d-bran","e":["🟤","⚖️"],"move":"shake","do":"Add the wheat bran.","how":"It looks like sawdust, and it tastes like a bakery.","measure":{"tool":"scale","amount":"20 g"}},{"id":"d-salt","e":["🧂","⚖️"],"move":"shake","do":"Add the salt.","how":"Not iodized. Brian was very clear about that.","measure":{"tool":"scale","amount":"20 g"}},{"id":"d-yeast","e":["🫧","🥄"],"move":"shake","do":"Add the rest of the yeast.","how":"More of it this time, because now you want it to hurry.","measure":{"tool":"spoon","amount":"3/4 tsp","also":"3 g"}},{"id":"d-stir","e":["🥄"],"move":"stir","do":"Stir the dry mix.","how":"Until the speckles are even all the way through."}]},{"name":"Dough","color":"#a9d8ff","steps":[{"id":"w-water","e":["💧","🥣"],"move":"pour","do":"Pour warm water around the bubbly tub.","how":"105°F (41°C). Pour along the edges, so the poolish lets go of the sides.","measure":{"tool":"scale","amount":"280 g"}},{"id":"w-tip","e":["🥣","🌾"],"move":"pour","do":"Tip all of it into the dry mix.","how":"Every last gloopy bit."},{"id":"w-mix","e":["✋","💧"],"move":"stir","do":"Mix it with a wet hand.","how":"Squish and fold until no dry flour hides at the bottom. Wet your hand again when it sticks."},{"id":"w-rest","e":["😴","🥣"],"move":"steam","do":"Cover the dough and let it rest.","how":"Half an hour. It looks rough now, and that is fine.","timer":{"min":30,"label":"Dough","then":"Give the dough its first fold.","wait":true}},{"id":"w-fold1","e":["✋","🥣"],"move":"flip","do":"Fold the dough.","how":"Wet hand. Pull one side up and over, turn the tub a quarter, and go all the way around."},{"id":"w-rest2","e":["😴","🥣"],"move":"steam","do":"Cover it for another half hour.","how":"You can feel it getting stretchier.","timer":{"min":30,"label":"Dough","then":"Give the dough its second fold.","wait":true}},{"id":"w-fold2","e":["✋","🥣"],"move":"flip","do":"Fold it one more time.","how":"Same moves. It should hold its shape a little better now."},{"id":"w-rise","e":["🎈","🥣"],"move":"steam","do":"Cover it and let it grow.","how":"One to two hours, until it is big, soft and jiggly.","timer":{"min":75,"label":"Rise","then":"Big and jiggly? Shape it. If not, wait.","wait":true}}]},{"name":"Shape","color":"#ffb7a1","steps":[{"id":"s-dust","e":["🌾","🧺"],"move":"shake","do":"Flour two bowls or baskets.","how":"Pick ones a little bigger than each ball of dough. Be generous with the flour."},{"id":"s-tip","e":["🌾","🥣"],"move":"pour","do":"Tip the dough onto a floured counter.","how":"Go gently, so you keep the bubbles."},{"id":"s-half","e":["🔪","🍞"],"move":"chop","do":"Cut the dough in two.","how":"Close enough is close enough."},{"id":"s-ball","e":["✋","🍞"],"move":"flip","do":"Pull each half into a tight ball.","how":"Fold the edges to the middle, flip it over, and drag it toward you until the top is snug."},{"id":"s-in","e":["🍞","🧺"],"move":"drop","do":"Put the balls in the floured bowls.","how":"Folded side down."},{"id":"s-proof","e":["😴","🍞"],"move":"steam","do":"Cover them with a towel.","how":"About an hour. Next you heat the pots, because they need most of that hour.","timer":{"min":60,"label":"Loaves","then":"Poke one. If it springs back slowly, bake.","wait":true,"meanwhile":["s-oven"]}},{"id":"s-oven","e":["🔥","🥘"],"move":"sizzle","do":"Heat the Dutch ovens at 475°F.","how":"246°C, lids on, in the oven. Brian wrote \"HOT!\" and he meant it. Get out your thickest mitts."}]},{"name":"Bake","color":"#ffa36b","steps":[{"id":"b-in","e":["🍞","🥘"],"move":"drop","do":"Turn each loaf into a hot pot.","how":"Mitts on. One pot? Bake one loaf, and keep the other in the fridge until it is empty."},{"id":"b-lid","e":["🥘","🔥"],"move":"steam","do":"Lids on, and back in the oven.","how":"The lid traps the steam, and the steam makes the crust crackle.","timer":{"min":30,"label":"Lids on","then":"Take the lids off.","wait":true}},{"id":"b-off","e":["🥘","💨"],"move":"steam","do":"Take the lids off and keep baking.","how":"Mitts on, and lean back from the steam. Check it after 15 minutes.","timer":{"min":15,"label":"Lids off","then":"Check the color and the temperature.","wait":true}},{"id":"b-check","e":["🌡️","🍞"],"move":"bounce","do":"Check the middle of a loaf.","how":"You want 195°F (91°C) and a deep brown crust. Not there? Give it 5 more minutes.","canTime":"5 more"},{"id":"b-rack","e":["🍞","🧤"],"move":"drop","do":"Move the loaves to a rack.","how":"Listen closely, and you can hear the crust crackle."},{"id":"b-rest","e":["😴","🍞"],"move":"steam","do":"Let them rest for 90 minutes.","how":"Brian's rule. The middle is still setting, so hide the bread knife.","timer":{"min":90,"label":"Bread","then":"Slice it, and send Brian a picture."}}]}],"from":"Brian's notes on the harvest bread in Flour Water Salt Yeast, by Ken Forkish","source":"https://www.eatyourbooks.com/library/recipes/926584/harvest-bread-with-poolish"}
 </script>
 <script>
 const $ = (s, el = document) => el.querySelector(s)
@@ -757,23 +740,39 @@ function pitcher(cups, color) {
   </svg></div>`
 }
 
-// ── the shelf ──
+// ── one recipe, before you start ──
+const host = r => new URL(r.source).hostname.replace(/^www\./, '')
+const linked = r => /^https?:\/\//.test(r.source || '')
+const cookOf = r => r.from || (linked(r) ? host(r) : '')
+// the cook a recipe came from, with a link to their page when there is one
+const credit = r => linked(r) ? `<a href="${esc(r.source)}" target="_blank" rel="noopener noreferrer">${esc(cookOf(r))}</a>` : esc(cookOf(r))
+function lookOf(r) {
+  const last = SHARED ? null : madeOf(r.id).at(-1)
+  return `<div class="stage look"><section class="about"><div class="serve">${smallPlate(r)}</div><div>
+      <h1 tabindex="-1">${esc(r.name)}</h1><p class="line">${esc(r.tagline)}</p>
+      <p class="facts">${esc(r.serves)} · ${esc(r.time)} · ${stepsOf(r).length} small steps${last ? `<br>Last made ${esc(day(last.on))}: ${esc(last.verdict)}` : ''}${cookOf(r) ? '<br>From ' + credit(r) : ''}</p></div></section>
+      <section class="pantry" id="pantry"><header><h2>What you need</h2><span role="status">${outCount(r)}</span></header>
+        <div class="need" role="region" aria-label="What you need">${tiles(r)}</div><button class="more" data-do="more-need"><span></span>${I.down}</button></section></div>`
+}
+function goOf(r) {
+  const on = going(r), n = on ? stepsOf(r).findIndex(s => s.id === K.live.places[r.id]) : -1
+  return `<div class="next">${on ? '<button class="quiet" data-do="start">Start over</button>' : ''}<button class="main" data-do="${on ? 'resume' : 'start'}">${on ? n >= 0 ? 'Back to step ' + (n + 1) : 'Back to it' : 'Let\'s ' + verb(r)} ${I.next}</button></div>`
+}
+// the same page, for someone who got the link
 function sharedView(r) {
-  const place = K.live.places[r.id], going = !!place && place !== 'done', n = going ? stepsOf(r).findIndex(s => s.id === place) : -1
-  return `<div class="shelf shared"><header>${POT}<b>Chef Along</b></header>
-    <section class="col detail"><div class="lead">${smallPlate(r)}<div><h1>${esc(r.name)}</h1><p>${esc(r.tagline)}</p>
-      <p class="facts">${esc(r.serves)} · ${esc(r.time)} · ${stepsOf(r).length} small steps${r.source && /^https?:/.test(r.source) ? `<br>From <a href="${esc(r.source)}" target="_blank" rel="noopener noreferrer">${esc(r.from || new URL(r.source).hostname)}</a>` : ''}</p></div></div>
-      <div class="need">${tiles(r)}</div>
-      <div class="foot"><p class="facts hold">Keep this page open while you cook, so your timers can ring.</p>${going ? '<button class="quiet" data-do="start">Start over</button>' : ''}
-        <button class="main" data-do="${going ? 'resume' : 'start'}">${going ? n >= 0 ? 'Back to step ' + (n + 1) : 'Back to it' : 'Let\'s ' + verb(r)} ${I.next}</button></div></section>
+  return `<div class="cook sent"><header class="topline">${POT}<b>Chef Along</b></header>
+    ${lookOf(r)}
+    <div class="bar"><p class="facts hold">Keep this page open while you cook, so your timers can ring.</p>${goOf(r)}</div>
     <footer>Made with Chef Along in <a href="${HOME}">Astrolabe</a></footer></div>`
 }
+
+// ── the front ──
 // the end of a shared recipe is where Astrolabe comes up
 function sharedDone(r) {
   return `<div class="done">${smallPlate(r)}<h1>${r.kind === 'bake' ? 'You baked that.' : 'Dinner\'s up.'}</h1>
     <div class="acts"><button class="quiet" data-do="send">${I.send}<span>Share this recipe</span></button><button class="quiet" data-do="over">${I.back}<span>Start over</span></button></div>
     <section class="invite"><h2>Cook with your AI</h2><p>In Astrolabe, you can ask your AI questions while you cook, and add recipes from links, photos or a few words about what you're craving.</p>
-      <a class="main" href="${HOME}">Check out Astrolabe ${I.next}</a><p class="facts">${esc(r.name)}, made with Chef Along in Astrolabe.</p></section></div>`
+      <a class="main" href="${HOME}">Check out Astrolabe ${I.next}</a><p class="facts">${esc(r.name)}${cookOf(r) ? ' from ' + credit(r) : ''}, made with Chef Along in Astrolabe.</p></section></div>`
 }
 function shelfView() {
   if (SHARED) return sharedView(SHARED)
@@ -852,19 +851,14 @@ function refind() {
   const w = $('.front .say .main span'); if (w) w.textContent = goWord()
 }
 function recipeView(r) {
-  const on = going(r), n = on ? stepsOf(r).findIndex(s => s.id === K.live.places[r.id]) : -1, last = madeOf(r.id).at(-1)
   return `<div class="cook"><div class="topline"><button class="quiet" data-do="shelf">${I.back}<span>All recipes</span></button></div>
-    <div class="stage look"><section class="about"><div class="serve">${smallPlate(r)}</div><div>
-      <h1 tabindex="-1">${esc(r.name)}</h1><p class="line">${esc(r.tagline)}</p>
-      <p class="facts">${esc(r.serves)} · ${esc(r.time)} · ${stepsOf(r).length} small steps${last ? `<br>Last made ${esc(day(last.on))}: ${esc(last.verdict)}` : ''}${/^https?:\/\//.test(r.source || '') ? `<br>From <a href="${esc(r.source)}" target="_blank" rel="noopener noreferrer">${esc(r.from || new URL(r.source).hostname.replace(/^www\./, ''))}</a>` : r.from ? '<br>From ' + esc(r.from) : ''}</p></div></section>
-      <section class="pantry" id="pantry"><header><h2>What you need</h2><span role="status">${outCount(r)}</span></header>
-        <div class="need" role="region" aria-label="What you need">${tiles(r)}</div><button class="more" data-do="more-need"><span></span>${I.down}</button></section></div>
+    ${lookOf(r)}
     <div class="bar">
       <button class="quiet" data-do="ask" aria-label="Ask about this recipe">${I.ask}<span>Ask</span></button>
       <button class="quiet" data-do="share" aria-label="Share">${I.send}<span>${K.share.recipes[r.id] ? 'Shared' : 'Share'}</span></button>
       <button class="quiet" data-do="tweak" aria-label="Change it">${I.edit}<span>Change it</span></button>
       ${put(r) ? `<button class="quiet" data-do="keep" aria-label="Put it back">${I.away}<span>Put it back</span></button>` : `<button class="quiet" data-do="away" aria-label="Not for me">${I.away}<span>Not for me</span></button>`}
-      <div class="next">${on ? '<button class="quiet" data-do="start">Start over</button>' : ''}<button class="main" data-do="${on ? 'resume' : 'start'}">${on ? n >= 0 ? 'Back to step ' + (n + 1) : 'Back to it' : 'Let\'s ' + verb(r)} ${I.next}</button></div>
+      ${goOf(r)}
     </div></div>`
 }
 // the box you type, talk or drop photos into, on the shelf and in the conversation
@@ -991,28 +985,27 @@ function doneView(r) {
 // ── sharing a recipe ──
 // The chair is Astrolabe's background helper. It turns up here when sharing needs a hand.
 const CHAIR = '<svg class="chair" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="var(--steam)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10v29M33 10v29M15 10Q24 6 33 10M21 9.500v15M27 9.500v15M12.500 24.500h23M15 32.500h18"/></g></svg>'
-const theirs = r => /^https?:\/\//.test(r.source || '') && !K.share.recipes[r.id]
 function shareSheet(r) {
   const up = K.share.recipes[r.id], job = K.share.jobs[r.id], me = K.share.account
   const chair = (words, foot) => ['', `<div class="me from-chair">${CHAIR}<div>${words}<div class="foot">${foot}</div></div></div>`]
-  if (theirs(r)) { const who = r.from || new URL(r.source).hostname.replace(/^www\./, ''); return ['Share this recipe', `<p class="line">You got this one from ${esc(who)}, so this link goes to their page.</p><p class="link">${esc(r.source)}</p><div class="foot"><button class="main" data-do="copy" data-v="${esc(r.source)}">Copy the link</button></div>`] }
+  const page = linked(r) ? `<button class="quiet" data-do="copy" data-v="${esc(r.source)}">Copy the original link</button>` : ''
   if (job?.doing) return ['Share this recipe', `<div class="me thinking from-chair">${CHAIR}<div><p>${esc(job.doing)}.</p><p class="facts">You can keep cooking. The link will be here when you come back.</p></div></div>`]
   const oops = job?.error ? `<p class="line oops">${esc(job.error)}</p>` : ''
   if (up) return ['Share this recipe', `${oops}<p class="link">${esc(up.url)}</p>${up.live ? '' : '<p class="line">GitHub is taking a while, so give the link a few minutes to work.</p>'}${up.changed ? '<p class="line">You changed this recipe after you shared it.</p>' : ''}
     <div class="foot"><button class="quiet" data-do="unshare">Take it down</button><a class="quiet" href="${esc(up.url)}" target="_blank" rel="noopener noreferrer">Open the page</a>${up.changed ? '<button class="quiet" data-do="publish">Update the page</button>' : ''}<button class="main" data-do="copy" data-v="${esc(up.url)}">Copy the link</button></div>`]
-  if (me.state === 'signed-in') return ['Share this recipe', `${oops}<p class="line">You'll get a link to a page anyone can cook from, on a phone or laptop. People will see the ingredients and the steps. Your kitchen notes and questions stay on your computer.</p>
+  if (me.state === 'signed-in') return ['Share this recipe', `${oops}<p class="line">You'll get a link to a page anyone can cook from, on a phone or laptop. People will see the ingredients and the steps. Your kitchen notes and questions stay on your computer.${cookOf(r) ? ` We'll credit ${esc(cookOf(r))}${linked(r) ? ' and link to the original recipe' : ''}.` : ''}</p>
     <p class="facts">The page goes on your GitHub (${esc(me.login)}), where anyone can find it.</p>
-    <div class="foot"><a class="quiet" href="/share/${r.id}" target="_blank" rel="noopener">See the page first</a><button class="main" data-do="publish">Get a link ${I.next}</button></div>`]
+    <div class="foot"><a class="quiet" href="/share/${r.id}" target="_blank" rel="noopener">See the page first</a>${page}<button class="main" data-do="publish">Get a link ${I.next}</button></div>`]
   if (me.state === 'waiting') return chair(`<p>Your code is <b class="code">${esc(me.code)}</b></p><p class="facts">GitHub will ask you for it, and then ask if you want to connect this computer. I'll wait here.</p>`,
     `<button class="quiet" data-do="unconnect">Never mind</button><a class="main" href="${esc(me.url)}" target="_blank" rel="noopener noreferrer" data-do="copycode" data-v="${esc(me.code)}">Copy it and open GitHub</a>`)
   if (me.state === 'starting' || me.state === 'unknown') return ['', `<div class="me thinking from-chair">${CHAIR}<div><p>One second. I'm talking to GitHub.</p></div></div>`]
   if (me.state === 'missing') return chair(`<p>${esc(me.line)}</p><p class="facts">Install it, come back, and I'll take it from there.</p>`, '<a class="quiet" href="https://cli.github.com" target="_blank" rel="noopener noreferrer">Get it</a><button class="main" data-do="connect">I have it now</button>')
   if (me.state === 'offline') return chair(`<p>${esc(me.line)}</p>`, '<button class="main" data-do="recheck">Try again</button>')
   return chair(`<p>${esc(me.line || 'To share this, you\'ll need a GitHub account. It\'s free, and you can back up your Astrolabe there too. One sign-in, two jobs. I love efficiency.')}</p>`,
-    '<a class="quiet" href="https://github.com/signup" target="_blank" rel="noopener noreferrer">I need an account</a><button class="main" data-do="connect">Connect GitHub</button>')
+    '<a class="quiet" href="https://github.com/signup" target="_blank" rel="noopener noreferrer">I need an account</a>${page}<button class="main" data-do="connect">Connect GitHub</button>')
 }
 // once, when GitHub isn't connected yet, the chair looks in to say sharing is possible
-const chairWaits = () => !SHARED && picked && !sheet && localStorage.chefChair !== 'met' && ['signed-out', 'missing'].includes(K.share.account.state) && recipe(picked) && !theirs(recipe(picked))
+const chairWaits = () => !SHARED && picked && !sheet && localStorage.chefChair !== 'met' && ['signed-out', 'missing'].includes(K.share.account.state) && recipe(picked)
 const peekView = () => chairWaits() ? `<aside class="peek-in">${CHAIR}<p>Psst, it's the chair. Want to send people your recipes? I know a guy.</p><button class="main" data-do="chair">Go on</button><button class="x" data-do="nochair" aria-label="Close">${I.x}</button></aside>` : ''
 // the picture people see beside the link in a message
 async function cardOf(r) {
